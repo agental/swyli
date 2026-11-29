@@ -23,11 +23,22 @@
       ios: { live: true, url: "https://apps.apple.com/app/id6829770040" },
       android: { live: false, url: "https://play.google.com/store/apps/details?id=app.swyli.android" }
     };
+    // An ad link such as /get/?ct=m-img-en-v1 passes its campaign token to the App Store with
+    // Swyli's provider token, so App Store Connect counts that link's page views and downloads.
+    var APPLE_PROVIDER_TOKEN = "128810438";
+    function campaignToken() {
+      var match = /[?&]ct=([A-Za-z0-9._-]{1,40})(?:&|$)/.exec(location.search);
+      return match ? match[1] : "";
+    }
+    function appStoreURL(base) {
+      var token = campaignToken();
+      return token ? base + "?pt=" + APPLE_PROVIDER_TOKEN + "&ct=" + token + "&mt=8" : base;
+    }
     (function () {
       var ua = navigator.userAgent || "";
       var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
       var store = isIOS ? STORES.ios : (/Android/.test(ua) ? STORES.android : null);
-      if (store && store.live) location.replace(store.url);
+      if (store && store.live) location.replace(store === STORES.ios ? appStoreURL(store.url) : store.url);
     })();
   </script>
 </head>
@@ -37,7 +48,11 @@
     <h1>Swipe to clean your photos.</h1>
     <p class="meta">Keep what you love, clear the rest. Nothing is deleted until you confirm, and your photos stay on your phone.</p>
     <p class="meta">Swyli is on the App Store for iPhone. Swyli for Android is coming soon to Google Play.</p>
-    <p class="store"><a href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a></p>
+    <p class="store"><a id="appStoreBadge" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a></p>
+    <script>
+      var badge = document.getElementById("appStoreBadge");
+      badge.href = appStoreURL(badge.href);
+    </script>
     <div class="links">
       <a class="button" href="../">About Swyli</a>
     </div>
