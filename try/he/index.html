@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swyli · מנקים את הגלריה בהחלקה</title>
+  <meta name="description" content="האחסון מלא? ב־Swyli עוברים על התמונות והסרטונים בהחלקה. שום דבר לא נמחק לפני שמאשרים, והתמונות נשארות ב־iPhone.">
+  <link rel="canonical" href="https://swyliapp.com/try/he/">
+  <link rel="alternate" hreflang="en" href="https://swyliapp.com/try/">
+  <link rel="alternate" hreflang="he" href="https://swyliapp.com/try/he/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Swyli">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:title" content="האחסון מלא? מנקים בהחלקה.">
+  <meta property="og:description" content="מחליקים על התמונות והסרטונים. שום דבר לא נמחק לפני שמאשרים, והתמונות נשארות ב־iPhone.">
+  <meta property="og:url" content="https://swyliapp.com/try/he/">
+  <meta property="og:image" content="https://swyliapp.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="../../assets/swyli-icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .hero h1 { font-size: 40px; line-height: 1.15; margin: 4px 0 12px; }
+    .hero .lead { font-size: 19px; margin: 0 0 22px; }
+    .hero .note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 20px 14px; margin: 28px -20px 8px; scroll-snap-type: x mandatory; }
+    .shots img { flex: 0 0 auto; width: 180px; height: auto; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(5, 60, 53, 0.15); }
+    .points { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 24px 0; }
+    @media (min-width: 640px) { .points { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 46px; } }
+    .points .card { margin: 0; }
+    .points h2 { font-size: 18px; margin: 0 0 4px; }
+    .points p { margin: 0; color: var(--muted); font-size: 16px; }
+    .again { text-align: center; margin-top: 36px; }
+    .again .store { display: inline-block; }
+    .fine { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 28px 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><img src="../../assets/swyli-icon.png" alt=""><a href="../../">Swyli</a></header>
+    <section class="hero">
+      <h1>האחסון מלא? מנקים בהחלקה.</h1>
+      <p class="lead">ב־Swyli עוברים על הגלריה תמונה אחרי תמונה, וגם על הסרטונים: שמאלה למחיקה, ימינה לשמירה. שום דבר לא נמחק לפני שמאשרים, והתמונות נשארות ב־iPhone.</p>
+      <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/he-il" alt="להורדה מ־App Store" height="56"></a></p>
+      <p class="note">ההורדה בחינם. בתוכנית החינמית יש 25 מחיקות ביום, ועד 100 עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז 99.90 ₪ לשנה. מבטלים מתי שרוצים בהגדרות של ה־iPhone. ל־iPhone עם iOS 17 ומעלה.</p>
+    </section>
+    <script>
+      // Headline and lead by campaign group (?ct=try-he-<group>-v1). The default stays for anything else.
+      (function () {
+        var m = /[?&]ct=try-he-([a-z]+)-v\d+(?:&|$)/.exec(location.search);
+        var copy = {
+          moment: ["האחסון נגמר בדיוק ברגע הלא נכון?", "מפנים מקום לפני הרגע הבא. ב־Swyli עוברים על הגלריה תמונה אחרי תמונה: שמאלה למחיקה, ימינה לשמירה. שום דבר לא נמחק לפני שמאשרים."],
+          swipe: ["מסדרים את הגלריה בהחלקה.", "שמאלה למחיקה, ימינה לשמירה, תמונה אחרי תמונה וגם סרטונים. תמונות דומות מגיעות יחד, עם הצעה לטובה ביותר."],
+          space: ["רואים מה ממלא את ה־iPhone.", "הסרטונים הגדולים, העותקים וצילומי המסך מופיעים ראשונים. Swyli מוצא צילומי מסך שסיימו את תפקידם, ואפשר לשמור עותק קטן יותר של סרטון כבד."],
+          safe: ["שום דבר לא נמחק בלי אישור שלכם.", "עוברים על כל בחירה, ה־iPhone מבקש אישור, ומה שנמחק נשאר 30 יום ב״נמחקו לאחרונה״. המיון קורה ב־iPhone, ול־Swyli אין שרת."],
+          offer: ["מתחילים בחינם. הנה כל המחיר.", "בתוכנית החינמית יש 25 מחיקות ביום, ועד 100 עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז 99.90 ₪ לשנה. מבטלים מתי שרוצים בהגדרות של ה־iPhone."]
+        };
+        if (!m || !copy[m[1]]) return;
+        document.querySelector(".hero h1").textContent = copy[m[1]][0];
+        document.querySelector(".hero .lead").textContent = copy[m[1]][1];
+      })();
+    </script>
+    <div class="shots" aria-label="צילומי מסך של Swyli">
+      <img src="../../assets/try/he/shot-01.jpg" width="540" height="1173" alt="האחסון מלא? מנקים בהחלקה: תמונה מוחלקת ימינה לשמירה">
+      <img src="../../assets/try/he/shot-03.jpg" width="540" height="1173" alt="רואים מה תופס מקום: סרטונים גדולים ועותקים" loading="lazy">
+      <img src="../../assets/try/he/shot-04.jpg" width="540" height="1173" alt="שום דבר לא נמחק בלי אישור: הסקירה לפני מחיקה" loading="lazy">
+      <img src="../../assets/try/he/shot-09.jpg" width="540" height="1173" alt="פרטי מהיסוד: התמונות נשארות שלכם" loading="lazy">
+    </div>
+    <section class="points">
+      <div class="card"><h2>מחליקים כדי למיין</h2><p>עוברים על הגלריה תמונה אחרי תמונה, וגם על הסרטונים. שמאלה למחיקה, ימינה לשמירה.</p></div>
+      <div class="card"><h2>רואים מה תופס מקום</h2><p>הסרטונים הגדולים, העותקים וצילומי המסך מופיעים ראשונים. מתמונות דומות מקבלים הצעה לטובה ביותר.</p></div>
+      <div class="card"><h2>שום דבר לא נמחק בלי אישור</h2><p>עוברים על הכול קודם, ה־iPhone מבקש אישור, ומה שנמחק נשאר 30 יום ב״נמחקו לאחרונה״.</p></div>
+      <div class="card"><h2>פרטי מהיסוד</h2><p>בלי חשבון ובלי פרסומות. המיון קורה ב־iPhone, ול־Swyli אין שרת שאליו התמונות נשלחות.</p></div>
+    </section>
+    <div class="again">
+      <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/he-il" alt="להורדה מ־App Store" height="56"></a></p>
+    </div>
+    <p class="fine">Swyli Pro מתחדש אוטומטית במחיר שמוצג, אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה, כולל שבוע הניסיון. Swyli יכולה להזכיר לכם יומיים לפני ששבוע הניסיון נגמר. מבטלים בהגדרות של ה־iPhone: מקישים על השם שלכם ואז על ״מינויים״. החיוב וההחזרים מטופלים על ידי Apple. שבוע הניסיון מיועד למנויים חדשים. מה שנמחק מפנה מקום אחרי ריקון ״נמחקו לאחרונה״, או אחרי 30 יום.</p>
+    <footer><a href="../../privacy/">פרטיות</a> · <a href="../../terms/">תנאים</a> · <a href="../../support/">תמיכה</a><br>© 2026 Nachman Cohen · Swyli</footer>
+  </div>
+  <script>
+    // Same as the English page: an ad link such as /try/he/?ct=try-he-safe-v1 passes its campaign token
+    // to the App Store with Swyli's provider token. No automatic redirect.
+    (function () {
+      var match = /[?&]ct=([A-Za-z0-9._-]{1,40})(?:&|$)/.exec(location.search);
+      if (!match) return;
+      var links = document.querySelectorAll("a.appStoreLink");
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].href;
+        links[i].href = href + (href.indexOf("?") >= 0 ? "&" : "?") + "pt=128810438&ct=" + match[1] + "&mt=8";
+      }
+    })();
+  </script>
+</body>
+</html>
