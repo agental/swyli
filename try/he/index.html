@@ -59,9 +59,16 @@
       <p class="note">ההורדה בחינם. בתוכנית החינמית יש 25 מחיקות ביום, ועד 100 עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז 99.90 ₪ לשנה. מבטלים מתי שרוצים בהגדרות של ה־iPhone. ל־iPhone עם iOS 17 ומעלה.</p>
     </section>
     <script>
-      // Headline and lead by campaign group (?ct=try-he-<group>-v1). The default stays for anything else.
+      // Headline and lead by campaign group (?ct=try-he-<group>-v1, or try-w-he-<group>-v1 from the worldwide ad
+      // set). The default stays for anything else. Worldwide visitors are outside Israel, so the shekel price
+      // becomes "your country's yearly price in the App Store".
       (function () {
-        var m = /[?&]ct=try-he-([a-z]+)-v\d+(?:&|$)/.exec(location.search);
+        var world = /[?&]ct=try-w-he-[a-z]+-v\d+(?:&|$)/.test(location.search);
+        if (world) {
+          var note = document.querySelector(".hero .note");
+          if (note) note.textContent = note.textContent.replace("ואז 99.90 ₪ לשנה", "ואז המחיר השנתי של המדינה שלכם, כפי שמופיע ב־App Store");
+        }
+        var m = /[?&]ct=try-(?:w-)?he-([a-z]+)-v\d+(?:&|$)/.exec(location.search);
         var copy = {
           moment: ["האחסון נגמר בדיוק ברגע הלא נכון?", "מפנים מקום לפני הרגע הבא. ב־Swyli עוברים על הגלריה תמונה אחרי תמונה: שמאלה למחיקה, ימינה לשמירה. שום דבר לא נמחק לפני שמאשרים."],
           swipe: ["מסדרים את הגלריה בהחלקה.", "שמאלה למחיקה, ימינה לשמירה, תמונה אחרי תמונה וגם סרטונים. תמונות דומות מגיעות יחד, עם הצעה לטובה ביותר."],
@@ -71,7 +78,7 @@
         };
         if (!m || !copy[m[1]]) return;
         document.querySelector(".hero h1").textContent = copy[m[1]][0];
-        document.querySelector(".hero .lead").textContent = copy[m[1]][1];
+        document.querySelector(".hero .lead").textContent = world ? copy[m[1]][1].replace("ואז 99.90 ₪ לשנה", "ואז המחיר השנתי של המדינה שלכם, כפי שמופיע ב־App Store") : copy[m[1]][1];
       })();
     </script>
     <div class="shots" aria-label="צילומי מסך של Swyli">
