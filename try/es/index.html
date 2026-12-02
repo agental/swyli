@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swyli — Limpia tu carrete deslizando</title>
+  <meta name="description" content="¿Sin espacio? Limpia tu carrete deslizando. No se elimina nada hasta que lo revisas y lo confirmas, y las fotos se quedan en tu iPhone.">
+  <link rel="canonical" href="https://swyliapp.com/try/es/">
+  <link rel="alternate" hreflang="en" href="https://swyliapp.com/try/">
+  <link rel="alternate" hreflang="he" href="https://swyliapp.com/try/he/">
+  <link rel="alternate" hreflang="de" href="https://swyliapp.com/try/de/">
+  <link rel="alternate" hreflang="es" href="https://swyliapp.com/try/es/">
+  <link rel="alternate" hreflang="fr" href="https://swyliapp.com/try/fr/">
+  <link rel="alternate" hreflang="it" href="https://swyliapp.com/try/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://swyliapp.com/try/pt-BR/">
+  <link rel="alternate" hreflang="nl" href="https://swyliapp.com/try/nl/">
+  <link rel="alternate" hreflang="ru" href="https://swyliapp.com/try/ru/">
+  <link rel="alternate" hreflang="tr" href="https://swyliapp.com/try/tr/">
+  <link rel="alternate" hreflang="ja" href="https://swyliapp.com/try/ja/">
+  <link rel="alternate" hreflang="ko" href="https://swyliapp.com/try/ko/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://swyliapp.com/try/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://swyliapp.com/try/zh-Hant/">
+  <link rel="alternate" hreflang="x-default" href="https://swyliapp.com/try/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Swyli">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="¿Sin espacio? Desliza y libérala.">
+  <meta property="og:description" content="Limpia tu carrete deslizando. No se elimina nada hasta que lo revisas y lo confirmas, y las fotos se quedan en tu iPhone.">
+  <meta property="og:url" content="https://swyliapp.com/try/es/">
+  <meta property="og:image" content="https://swyliapp.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="../../assets/swyli-icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .hero h1 { font-size: 40px; line-height: 1.1; letter-spacing: -1px; margin: 4px 0 12px; text-wrap: balance; }
+    .hero .lead { font-size: 19px; margin: 0 0 22px; }
+    .hero .note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 20px 14px; margin: 28px -20px 8px; scroll-snap-type: x mandatory; }
+    .shots img { flex: 0 0 auto; width: 180px; height: auto; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 6px 18px rgba(5, 60, 53, 0.15); }
+    .points { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 24px 0; }
+    @media (min-width: 640px) { .points { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 46px; } }
+    .points .card { margin: 0; }
+    .points h2 { font-size: 18px; margin: 0 0 4px; }
+    .points p { margin: 0; color: var(--muted); font-size: 16px; }
+    .again { text-align: center; margin-top: 36px; }
+    .again .store { display: inline-block; }
+    .fine { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 28px 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><img src="../../assets/swyli-icon.png" alt=""><a href="../../">Swyli</a></header>
+    <section class="hero">
+      <h1>¿Sin espacio? Desliza y libérala.</h1>
+      <p class="lead">Swyli te muestra tus fotos y videos uno a uno: desliza a la izquierda para eliminar y a la derecha para conservar. No se elimina nada hasta que lo revisas y lo confirmas, y las fotos se quedan en tu iPhone.</p>
+      <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-es" alt="Consíguelo en el App Store" width="168" height="56"></a></p>
+      <p class="note">Gratis en el App Store. Plan gratis: 25 eliminaciones al día, que suben hasta 100 si deslizas varios días seguidos. Swyli Pro quita el límite: gratis durante 7 días; luego el precio anual de tu país, que verás en el App Store. Cancela cuando quieras en los Ajustes del iPhone. Para iPhone con iOS 17 o posterior.</p>
+    </section>
+    <script>
+      // Headline and lead by campaign group: ?ct=try-w-es-<group>-v1 (the worldwide ad set), and the
+      // try-es-<group>-vN, try-<group>-vN and earlier m-try-en-<ad>-v1 formats. Unknown or missing ct keeps
+      // the default. No price is printed on this page: the App Store shows the yearly price of the visitor's country.
+      (function () {
+        var ct = (/[?&]ct=([A-Za-z0-9._-]{1,40})(?:&|$)/.exec(location.search) || [])[1] || "";
+        var old = { c10: "moment", c11: "moment", moments: "moment", birthday: "moment", c07: "swipe", c08: "swipe", c09: "swipe" };
+        var m = /^try-w-es-([a-z]+)-v\d+$/.exec(ct) || /^try-es-([a-z]+)-v\d+$/.exec(ct) || /^try-([a-z]+)-v\d+$/.exec(ct) || /^m-try-en-([a-z0-9]+)-v\d+$/.exec(ct);
+        var group = m ? (old[m[1]] || m[1]) : "";
+        var copy = {
+          moment: ["¿Sin espacio justo en el peor momento?", "Haz espacio antes del próximo momento. Swyli te muestra tus fotos una a una: desliza a la izquierda para eliminar y a la derecha para conservar. No se elimina nada hasta que lo revisas y lo confirmas."],
+          swipe: ["Limpia tu carrete deslizando.", "Desliza a la izquierda para eliminar y a la derecha para conservar, una foto o un video a la vez. Las fotos similares aparecen agrupadas, y Swyli sugiere la mejor toma de cada grupo."],
+          space: ["Mira qué llena tu iPhone.", "Primero aparecen tus videos más grandes, las copias y las capturas. Swyli encuentra las capturas que ya cumplieron su función y puede crear una copia comprimida de un video grande."],
+          safe: ["Nada se borra hasta que tú lo digas.", "Eliminar nunca es automático: revisas los elementos y Fotos te pide confirmar. Los elementos eliminados se quedan en Eliminado durante 30 días. Swyli ordena tus fotos en tu iPhone y no tiene servidores."],
+          offer: ["Empieza gratis. Aquí tienes todo sobre el precio.", "Plan gratis: 25 eliminaciones al día, que suben hasta 100 si deslizas varios días seguidos. Swyli Pro quita el límite: gratis durante 7 días; luego el precio anual de tu país, que verás en el App Store. Cancela cuando quieras en los Ajustes del iPhone."]
+        };
+        if (copy[group]) {
+          document.querySelector(".hero h1").textContent = copy[group][0];
+          document.querySelector(".hero .lead").textContent = copy[group][1];
+        }
+      })();
+    </script>
+    <div class="shots" aria-label="Capturas de pantalla de Swyli">
+      <img src="../../assets/try/es/shot-01.jpg" width="540" height="1173" alt="¿Sin espacio? Desliza y libérala">
+      <img src="../../assets/try/es/shot-03.jpg" width="540" height="1173" alt="Lo que ocupa: videos grandes, copias" loading="lazy">
+      <img src="../../assets/try/es/shot-04.jpg" width="540" height="1173" alt="Nada se borra hasta que tú lo digas" loading="lazy">
+      <img src="../../assets/try/es/shot-09.jpg" width="540" height="1173" alt="Siempre privada: tus fotos son tuyas" loading="lazy">
+    </div>
+    <section class="points">
+      <div class="card"><h2>Desliza para ordenar</h2><p>Ve tus fotos y videos de uno en uno. Desliza a la izquierda para eliminar y a la derecha para conservar.</p></div>
+      <div class="card"><h2>Encuentra lo que sobra</h2><p>Primero aparecen tus videos más grandes, las copias y las capturas. Swyli sugiere la mejor toma de cada grupo de fotos similares.</p></div>
+      <div class="card"><h2>Nada se borra hasta que tú lo digas</h2><p>Eliminar nunca es automático: revisas los elementos y Fotos te pide confirmar. Los elementos eliminados se quedan en Eliminado durante 30 días.</p></div>
+      <div class="card"><h2>Privada por diseño</h2><p>Sin cuenta y sin anuncios. Swyli no tiene servidores y nunca sube tus fotos.</p></div>
+    </section>
+    <div class="again">
+      <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-es" alt="Consíguelo en el App Store" width="168" height="56"></a></p>
+    </div>
+    <p class="fine">Las suscripciones se renuevan automáticamente al precio indicado en el App Store, salvo que se cancelen al menos 24 horas antes del final del periodo actual, incluida la semana gratis. Swyli puede recordártelo 2 días antes de que termine la prueba. Gestiona o cancela en Ajustes › Cuenta de Apple › Suscripciones. Apple gestiona los cobros y los reembolsos. La semana gratis es para nuevos suscriptores. El espacio vuelve cuando se vacía Eliminado, o a los 30 días.</p>
+    <footer><a href="../../privacy/">Política de privacidad</a> · <a href="../../terms/">Términos de uso</a> · <a href="../../support/">Soporte</a><br>© 2026 Nachman Cohen · Swyli</footer>
+  </div>
+  <script>
+    // Same as the English page: an ad link such as /try/es/?ct=try-w-es-moment-v1 passes its campaign token
+    // to the App Store with Swyli's provider token, so App Store Connect counts that link's page views and downloads.
+    // No automatic redirect: the visitor sees this page and taps the App Store button.
+    (function () {
+      var match = /[?&]ct=([A-Za-z0-9._-]{1,40})(?:&|$)/.exec(location.search);
+      if (!match) return;
+      var links = document.querySelectorAll("a.appStoreLink");
+      for (var i = 0; i < links.length; i++) {
+        var href = links[i].href;
+        links[i].href = href + (href.indexOf("?") >= 0 ? "&" : "?") + "pt=128810438&ct=" + match[1] + "&mt=8";
+      }
+    })();
+  </script>
+</body>
+</html>
