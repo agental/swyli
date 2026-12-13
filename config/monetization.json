@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    { "placement": "appReturn", "onlyColdLaunch": true, "maxPerSession": 1 },
+    { "placement": "swipeCount", "everyNthSwipe": 20 },
+    { "placement": "swipeRoundEnd", "everyNthRound": 1, "maxTotal": 1, "requiresTrialEligible": true, "requiresProducts": true,
+      "notAfterInSession": ["appReturn"], "sharesCapWith": ["freeLimit"] },
+    { "placement": "freeLimit" },
+    { "placement": "featureGate" },
+    { "placement": "proButton" }
+  ],
+  "experiments": []
+}
