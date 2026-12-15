@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A gift from a friend · Swyli</title>
+  <meta name="description" content="A friend invited you to Swyli. Enter their code in the app and you both get 500 free deletions.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://swyliapp.com/invite/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Swyli">
+  <meta property="og:title" content="My gift to you: a clean camera roll (finally!) 🎁">
+  <meta property="og:description" content="Swipe through your photos and free up space on your iPhone. Nothing is deleted until you confirm.">
+  <meta property="og:url" content="https://swyliapp.com/invite/">
+  <meta property="og:image" content="https://swyliapp.com/assets/og-invite.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Swyli on two iPhones, with +500 free deletions for you">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="../assets/swyli-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .code { margin: 18px 0 6px; font: 900 44px/1 -apple-system, "SF Pro Rounded", sans-serif; letter-spacing: 8px; }
+    .copy { font: 700 15px -apple-system, sans-serif; padding: 9px 16px; border-radius: 20px; border: 0; background: #a6f45b; color: #053c35; cursor: pointer; }
+    .hint { font-size: 14px; opacity: .75; }
+  </style>
+  <script>
+    // Invite links carry the friend's code: /invite/?code=CSH8Q. Downloads from here count as campaign "invite".
+    var APP_STORE = "https://apps.apple.com/app/swyli/id6829770040?pt=128810438&ct=invite&mt=8";
+    function inviteCode() {
+      var m = /[?&]code=([A-HJ-NP-Za-hj-np-z2-9]{5})(?:&|$)/.exec(location.search);
+      return m ? m[1].toUpperCase() : "";
+    }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header><img src="../assets/swyli-icon.png" alt=""><a href="../">Swyli</a></header>
+    <h1>A gift from a friend 🎁</h1>
+    <p class="meta">Get Swyli, then enter this code in More › Redeem code within a week. You both get 500 free deletions.</p>
+    <div id="codeBox" hidden>
+      <div class="code" id="code"></div>
+      <button class="copy" id="copy" type="button">Copy code</button>
+    </div>
+    <p class="store"><a id="appStoreBadge" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a></p>
+    <p class="hint">Swyli sorts your photos with a swipe. Nothing is deleted until you confirm, and your photos stay on your phone.</p>
+    <script>
+      var code = inviteCode();
+      var badge = document.getElementById("appStoreBadge");
+      badge.href = APP_STORE;
+      if (code) {
+        document.getElementById("codeBox").hidden = false;
+        document.getElementById("code").textContent = code;
+        var copy = function () { try { navigator.clipboard.writeText(code); } catch (e) {} };
+        document.getElementById("copy").addEventListener("click", function () { copy(); this.textContent = "Copied"; });
+        // Copy on the way to the App Store too, so the code is ready to paste after installing.
+        badge.addEventListener("click", copy);
+      }
+    </script>
+    <div class="links">
+      <a class="button" href="../">About Swyli</a>
+    </div>
+    <footer>© 2026 Nachman Cohen · Swyli</footer>
+  </div>
+</body>
+</html>
