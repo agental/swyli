@@ -31,6 +31,14 @@
       var m = /[?&]code=([A-HJ-NP-Za-hj-np-z2-9]{5})(?:&|$)/.exec(location.search);
       return m ? m[1].toUpperCase() : "";
     }
+    // iPhones and iPads go straight to the App Store, as Picnic's invite links do; chat apps still read
+    // this page's preview (they don't run scripts). The code is in the message itself. Other devices
+    // see the page with the code.
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      if (isIOS) location.replace(APP_STORE);
+    })();
   </script>
 </head>
 <body>
