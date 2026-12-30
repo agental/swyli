@@ -55,34 +55,27 @@
       <h1>Storage full? Swipe it clean.</h1>
       <p class="lead">Swyli shows your camera roll one photo or video at a time: left to mark for review, right to keep. Nothing is deleted until you confirm, and your photos stay on your iPhone.</p>
       <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a></p>
-      <p class="note">Free to download. Free plan: 25 deletions a day, up to 100 with a daily streak. Swyli Pro removes the limit: 7 days free, then the yearly price for your country, shown in the App Store. Cancel anytime in iPhone Settings. For iPhone with iOS 17 or later.</p>
+      <p class="note">Free to download. Free plan: a limited number of deletions a day, more with a daily streak. Swyli Pro removes the limit: 7 days free, then the weekly price for your country, shown in the App Store. Cancel anytime in iPhone Settings. For iPhone with iOS 17 or later.</p>
     </section>
     <script>
       // The headline follows the ad that brought the visitor (?ct=try-<group>-v2, or the earlier
       // m-try-en-<ad>-v1 tokens), so the page continues the ad's promise. Unknown or missing ct keeps
-      // the default. The price shown follows the device region when it is one of the campaign countries;
-      // every price is also listed in the note at the bottom.
+      // the default. No price is printed on this page: the App Store shows the weekly price of the visitor's country.
       (function () {
         var ct = (/[?&]ct=([A-Za-z0-9._-]{1,40})(?:&|$)/.exec(location.search) || [])[1] || "";
         var old = { c10: "moment", c11: "moment", moments: "moment", birthday: "moment", c07: "swipe", c08: "swipe", c09: "swipe" };
         var m = /^try-w-en-([a-z]+)-v\d+$/.exec(ct) || /^try-([a-z]+)-v\d+$/.exec(ct) || /^m-try-en-([a-z0-9]+)-v\d+$/.exec(ct);
         var group = m ? (old[m[1]] || m[1]) : "";
-        var region = (((navigator.languages && navigator.languages[0]) || navigator.language || "").split("-")[1] || "").toUpperCase();
-        var price = { US: "$29.99", GB: "£29.99", CA: "CA$39.99", AU: "A$49.99", NZ: "NZ$49.99", IE: "€34.99" }[region];
-        var priceText = price ? price + " a year" : "the yearly price for your country, shown in the App Store";
         var copy = {
           moment: ["Storage full at the wrong moment?", "Make room before the next one. Swyli shows your camera roll one photo at a time: left to mark for review, right to keep. Nothing is deleted until you confirm."],
           swipe: ["Sort your camera roll with a swipe.", "Left to mark for review, right to keep, one photo or video at a time. Similar shots come grouped, with the best one suggested."],
           space: ["See what's filling your iPhone.", "Your biggest videos, copies and screenshots come first. Swyli finds screenshots that already did their job, and can save a smaller copy of a big video."],
           safe: ["Nothing is deleted until you say so.", "You review every choice, your iPhone asks you to confirm, and deleted photos stay in Recently Deleted for 30 days. Swyli sorts your photos on your iPhone and has no server."],
-          offer: ["Start free. Here's the whole price.", "Free plan: 25 deletions a day, up to 100 with a daily streak. Swyli Pro removes the limit: 7 days free, then " + priceText + ". Cancel anytime in iPhone Settings."]
+          offer: ["Start free. Here's the whole price.", "Free plan: a limited number of deletions a day, more with a daily streak. Swyli Pro removes the limit: 7 days free, then the weekly price for your country, shown in the App Store. Cancel anytime in iPhone Settings."]
         };
         if (copy[group]) {
           document.querySelector(".hero h1").textContent = copy[group][0];
           document.querySelector(".hero .lead").textContent = copy[group][1];
-        }
-        if (price) {
-          document.querySelector(".hero .note").textContent = "Free to download. Free plan: 25 deletions a day, up to 100 with a daily streak. Swyli Pro removes the limit: 7 days free, then " + price + " a year. Cancel anytime in iPhone Settings. For iPhone with iOS 17 or later.";
         }
       })();
     </script>
@@ -101,7 +94,7 @@
     <div class="again">
       <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></a></p>
     </div>
-    <p class="fine">Swyli Pro renews automatically at the price shown unless you cancel at least 24 hours before the end of the current period, including the free week. Swyli can remind you 2 days before the free week ends. Manage or cancel in iPhone Settings › your name › Subscriptions. Apple handles billing and refunds. The free week is for new subscribers. Yearly prices: US $29.99 · UK £29.99 · Canada CA$39.99 · Australia A$49.99 · New Zealand NZ$49.99 · Ireland €34.99. Pro Weekly is $7.99 a week in the US, with no free trial. Deleted photos free up space once Recently Deleted is emptied, or after 30 days.</p>
+    <p class="fine">Swyli Pro renews automatically at the price shown unless you cancel at least 24 hours before the end of the current period, including the free week. Manage or cancel in iPhone Settings › your name › Subscriptions. Apple handles billing and refunds. The free week is for new subscribers. Swyli Pro is one weekly plan; the App Store shows its price for your country before you confirm. Deleted photos free up space once Recently Deleted is emptied, or after 30 days.</p>
     <footer><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a><br>© 2026 Nachman Cohen · Swyli</footer>
   </div>
   <script>

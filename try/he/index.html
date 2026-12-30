@@ -56,29 +56,23 @@
       <h1>האחסון מלא? מנקים בהחלקה.</h1>
       <p class="lead">ב־Swyli עוברים על הגלריה תמונה אחרי תמונה, וגם על הסרטונים: שמאלה לסימון, ימינה לשמירה. שום דבר לא נמחק לפני שמאשרים, והתמונות נשארות ב־iPhone.</p>
       <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/he-il" alt="להורדה מ־App Store" height="56"></a></p>
-      <p class="note">ההורדה בחינם. בתוכנית החינמית יש 25 מחיקות ביום, ועד 100 עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז 99.90 ₪ לשנה. מבטלים מתי שרוצים בהגדרות של ה־iPhone. ל־iPhone עם iOS 17 ומעלה.</p>
+      <p class="note">ההורדה בחינם. בתוכנית החינמית מספר המחיקות ביום מוגבל, והוא גדל עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז המחיר השבועי שמופיע ב־App Store. מבטלים מתי שרוצים בהגדרות של ה־iPhone. ל־iPhone עם iOS 17 ומעלה.</p>
     </section>
     <script>
       // Headline and lead by campaign group (?ct=try-he-<group>-v1, or try-w-he-<group>-v1 from the worldwide ad
-      // set). The default stays for anything else. Worldwide visitors are outside Israel, so the shekel price
-      // becomes "your country's yearly price in the App Store".
+      // set). The default stays for anything else. No price is printed on this page: the App Store shows it.
       (function () {
-        var world = /[?&]ct=try-w-he-[a-z]+-v\d+(?:&|$)/.test(location.search);
-        if (world) {
-          var note = document.querySelector(".hero .note");
-          if (note) note.textContent = note.textContent.replace("ואז 99.90 ₪ לשנה", "ואז המחיר השנתי של המדינה שלכם, כפי שמופיע ב־App Store");
-        }
         var m = /[?&]ct=try-(?:w-)?he-([a-z]+)-v\d+(?:&|$)/.exec(location.search);
         var copy = {
           moment: ["האחסון נגמר בדיוק ברגע הלא נכון?", "מפנים מקום לפני הרגע הבא. ב־Swyli עוברים על הגלריה תמונה אחרי תמונה: שמאלה לסימון, ימינה לשמירה. שום דבר לא נמחק לפני שמאשרים."],
           swipe: ["מסדרים את הגלריה בהחלקה.", "שמאלה לסימון, ימינה לשמירה, תמונה אחרי תמונה וגם סרטונים. תמונות דומות מגיעות יחד, עם הצעה לטובה ביותר."],
           space: ["רואים מה ממלא את ה־iPhone.", "הסרטונים הגדולים, העותקים וצילומי המסך מופיעים ראשונים. Swyli מוצא צילומי מסך שסיימו את תפקידם, ואפשר לשמור עותק קטן יותר של סרטון כבד."],
           safe: ["שום דבר לא נמחק בלי אישור שלכם.", "עוברים על כל בחירה, ה־iPhone מבקש אישור, ומה שנמחק נשאר 30 יום ב״נמחקו לאחרונה״. המיון קורה ב־iPhone, ול־Swyli אין שרת."],
-          offer: ["מתחילים בחינם. הנה כל המחיר.", "בתוכנית החינמית יש 25 מחיקות ביום, ועד 100 עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז 99.90 ₪ לשנה. מבטלים מתי שרוצים בהגדרות של ה־iPhone."]
+          offer: ["מתחילים בחינם. הנה כל המחיר.", "בתוכנית החינמית מספר המחיקות ביום מוגבל, והוא גדל עם רצף יומי. Swyli Pro מסיר את המגבלה: שבוע חינם, ואז המחיר השבועי שמופיע ב־App Store. מבטלים מתי שרוצים בהגדרות של ה־iPhone."]
         };
         if (!m || !copy[m[1]]) return;
         document.querySelector(".hero h1").textContent = copy[m[1]][0];
-        document.querySelector(".hero .lead").textContent = world ? copy[m[1]][1].replace("ואז 99.90 ₪ לשנה", "ואז המחיר השנתי של המדינה שלכם, כפי שמופיע ב־App Store") : copy[m[1]][1];
+        document.querySelector(".hero .lead").textContent = copy[m[1]][1];
       })();
     </script>
     <div class="shots" aria-label="צילומי מסך של Swyli">
@@ -96,7 +90,7 @@
     <div class="again">
       <p class="store"><a class="appStoreLink" href="https://apps.apple.com/app/swyli/id6829770040"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/he-il" alt="להורדה מ־App Store" height="56"></a></p>
     </div>
-    <p class="fine">Swyli Pro מתחדש אוטומטית במחיר שמוצג, אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה, כולל שבוע הניסיון. Swyli יכולה להזכיר לכם יומיים לפני ששבוע הניסיון נגמר. מבטלים בהגדרות של ה־iPhone: מקישים על השם שלכם ואז על ״מינויים״. החיוב וההחזרים מטופלים על ידי Apple. שבוע הניסיון מיועד למנויים חדשים. מה שנמחק מפנה מקום אחרי ריקון ״נמחקו לאחרונה״, או אחרי 30 יום.</p>
+    <p class="fine">Swyli Pro מתחדש אוטומטית במחיר שמוצג, אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה, כולל שבוע הניסיון. מבטלים בהגדרות של ה־iPhone: מקישים על השם שלכם ואז על ״מינויים״. החיוב וההחזרים מטופלים על ידי Apple. שבוע הניסיון מיועד למנויים חדשים. מה שנמחק מפנה מקום אחרי ריקון ״נמחקו לאחרונה״, או אחרי 30 יום.</p>
     <footer><a href="../../privacy/">פרטיות</a> · <a href="../../terms/">תנאים</a> · <a href="../../support/">תמיכה</a><br>© 2026 Nachman Cohen · Swyli</footer>
   </div>
   <script>
